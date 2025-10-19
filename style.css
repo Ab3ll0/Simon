@@ -1,0 +1,61 @@
+html {
+    background-color: #19183B;
+}
+
+footer {
+    color: white;
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: inherit;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 48px;
+    color: white;
+    text-align: center;
+}
+
+.colorBlocks{
+    display: grid;
+    grid-template-columns: 0fr 0fr;
+    justify-content: center;
+}
+
+.btn {
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    border: 7px solid black;
+    border-radius: 25px;
+}
+
+.wrong {
+    background-color: red;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.pressed {
+    background-color: grey;
+    box-shadow: white 0 0 7px;
+}
+
